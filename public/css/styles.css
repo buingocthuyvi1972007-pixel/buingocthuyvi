@@ -1,0 +1,8 @@
+:root { --orange: #f38a00; }
+        
+        .nav-item { border-left: 1px solid #eee; background-color: #fff; transition: 0.2s; }
+        .nav-link { color: var(--orange) !important; }
+        .nav-item.active { background-color: var(--orange) !important; }
+        .nav-item.active .nav-link { color: #fff !important; }
+        .nav-item:hover { background-color: var(--orange) !important; }
+        .nav-item:hover .nav-link { color: #fff !important; }
